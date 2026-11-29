@@ -1,6 +1,6 @@
 {
   "profile_id": "qqAsAJ4AAAAJ",
-  "citations": 206,
+  "citations": 208,
   "h_index": 6,
   "i10_index": 5,
   "articles": [
@@ -41,8 +41,8 @@
     },
     {
       "title": "E-NERVE: An Edge-Adaptive, NAF-Empowered, Resource-Efficient Versatile AI Inference Engine",
-      "citations": 0,
-      "cited_by_url": ""
+      "citations": 1,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5833336008261717373"
     },
     {
       "title": "FALCON-XR: Flexible and hybrid low-precision floating-point compute engine for energy-efficient XR perception acceleration",
@@ -126,7 +126,7 @@
     },
     {
       "title": "TREA: Low-Precision Time-Multiplexed, Resource-Efficient Edge Accelerator for Object Detection and Classification",
-      "citations": 1,
+      "citations": 2,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15349601218810495778"
     },
     {
@@ -140,7 +140,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1836583490008800653"
     }
   ],
-  "updated_at": "2026-11-24T13:53:42Z",
-  "synced_at": "2026-11-28T11:57:37Z",
+  "updated_at": "2026-11-29T12:08:21Z",
+  "synced_at": "2026-11-29T12:08:21Z",
   "source_url": "https://scholar.google.com/citations?user=qqAsAJ4AAAAJ&hl=en&oi=ao"
 }
