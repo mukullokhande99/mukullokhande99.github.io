@@ -1,6 +1,6 @@
 {
   "profile_id": "qqAsAJ4AAAAJ",
-  "citations": 208,
+  "citations": 209,
   "h_index": 6,
   "i10_index": 5,
   "articles": [
@@ -33,6 +33,11 @@
       "title": "BRAIN-AD: A Bit-Serial, ReRAM-Empowered Digital Processing-in-Memory Macro for Autonomous Driving",
       "citations": 0,
       "cited_by_url": ""
+    },
+    {
+      "title": "Corvet: A cordic-powered, resource-frugal mixed-precision vector processing engine for high-throughput aiot applications",
+      "citations": 1,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15147592067877135743"
     },
     {
       "title": "CURIE: An Area-Efficient 63-TOPS/W Multi-Precision 4 Kb Digital Memory-In-Situ Inference Engine for DNNs & Spiking ML Workloads",
@@ -140,7 +145,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1836583490008800653"
     }
   ],
-  "updated_at": "2026-11-29T12:08:21Z",
-  "synced_at": "2026-12-01T21:27:19Z",
+  "updated_at": "2026-12-03T02:35:35Z",
+  "synced_at": "2026-12-03T02:35:35Z",
   "source_url": "https://scholar.google.com/citations?user=qqAsAJ4AAAAJ&hl=en&oi=ao"
 }
