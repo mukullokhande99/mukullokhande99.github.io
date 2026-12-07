@@ -1,7 +1,7 @@
 {
   "profile_id": "qqAsAJ4AAAAJ",
-  "citations": 209,
-  "h_index": 6,
+  "citations": 219,
+  "h_index": 7,
   "i10_index": 5,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16219115234406828143"
     },
     {
-      "title": "Area-optimized 2D Interleaved Adder Tree Design for Sparse DCIM Edge Processing",
+      "title": "Area-optimized 2D interleaved adder tree design for sparse DCIM edge processing",
       "citations": 13,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4895385300727195788"
     },
@@ -31,6 +31,11 @@
     },
     {
       "title": "BRAIN-AD: A Bit-Serial, ReRAM-Empowered Digital Processing-in-Memory Macro for Autonomous Driving",
+      "citations": 0,
+      "cited_by_url": ""
+    },
+    {
+      "title": "CASTRA: A Digital Processing-In-situ SRAM Macro for Resource-Efficient TinyML Acceleration",
       "citations": 0,
       "cited_by_url": ""
     },
@@ -80,14 +85,29 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16507201400140370732"
     },
     {
+      "title": "Learning and Adaptive Runtime-Configurable AI Acceleration",
+      "citations": 0,
+      "cited_by_url": ""
+    },
+    {
       "title": "LPRE: Logarithmic Posit-enabled Reconfigurable edge-AI Engine",
-      "citations": 29,
+      "citations": 30,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8466834694576328665"
     },
     {
-      "title": "POLARON: Precision-aware On-device Learning and Adaptive Runtime-cONfigurable AI acceleration",
+      "title": "Macro for Edge AI Applications",
+      "citations": 0,
+      "cited_by_url": ""
+    },
+    {
+      "title": "POLARON: Precision-aware on-device learning and adaptive runtime-configurable AI acceleration",
       "citations": 5,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10779982914657884622"
+    },
+    {
+      "title": "Precision-aware Ondevice Learning and Adaptive Runtime-cONfigurable AI acceleration",
+      "citations": 9,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18431234439202964597"
     },
     {
       "title": "QForce-RL: Quantized FPGA-optimized Reinforcement Learning Compute Engine",
@@ -110,12 +130,12 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9726208681657052733"
     },
     {
-      "title": "ReLANCE: A Resource-Efficient Low-Latency Cortical Neural Acceleration Engine",
+      "title": "Relance: A resource-efficient low-latency cortical neural acceleration engine",
       "citations": 3,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1826341444851106079"
     },
     {
-      "title": "Retrospective: A CORDIC Based Configurable Activation Function for NN Applications",
+      "title": "Retrospective: A cordic based configurable activation function for nn applications",
       "citations": 23,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5665477958927018951"
     },
@@ -130,9 +150,14 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3563923412327302310"
     },
     {
-      "title": "TREA: Low-Precision Time-Multiplexed, Resource-Efficient Edge Accelerator for Object Detection and Classification",
+      "title": "TREA: Low-precision time-multiplexed, resource-efficient edge accelerator for object detection and classification",
       "citations": 2,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15349601218810495778"
+    },
+    {
+      "title": "TREA: Low-precision Time-Multiplexed, Resource-Efficient Edge Accelerator for Object Detection and Classification",
+      "citations": 0,
+      "cited_by_url": ""
     },
     {
       "title": "ULTRA-MACE: A Unified Low-bit Trans-precision Reconfigurable Multiply-Accumulate Compute Engine for Accelerated Computing",
@@ -145,7 +170,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1836583490008800653"
     }
   ],
-  "updated_at": "2026-12-03T02:35:35Z",
-  "synced_at": "2026-12-06T12:09:16Z",
+  "updated_at": "2026-12-07T13:44:56Z",
+  "synced_at": "2026-12-07T13:44:56Z",
   "source_url": "https://scholar.google.com/citations?user=qqAsAJ4AAAAJ&hl=en&oi=ao"
 }
