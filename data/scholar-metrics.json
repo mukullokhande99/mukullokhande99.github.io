@@ -1,6 +1,6 @@
 {
   "profile_id": "qqAsAJ4AAAAJ",
-  "citations": 219,
+  "citations": 217,
   "h_index": 7,
   "i10_index": 5,
   "articles": [
@@ -40,7 +40,7 @@
       "cited_by_url": ""
     },
     {
-      "title": "Corvet: A cordic-powered, resource-frugal mixed-precision vector processing engine for high-throughput aiot applications",
+      "title": "CORVET: A CORDIC-Powered, Resource-Frugal Mixed-Precision Vector Processing Engine for High-Throughput AIoT applications",
       "citations": 1,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15147592067877135743"
     },
@@ -51,8 +51,8 @@
     },
     {
       "title": "E-NERVE: An Edge-Adaptive, NAF-Empowered, Resource-Efficient Versatile AI Inference Engine",
-      "citations": 1,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5833336008261717373"
+      "citations": 0,
+      "cited_by_url": ""
     },
     {
       "title": "FALCON-XR: Flexible and hybrid low-precision floating-point compute engine for energy-efficient XR perception acceleration",
@@ -150,8 +150,8 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3563923412327302310"
     },
     {
-      "title": "TREA: Low-precision time-multiplexed, resource-efficient edge accelerator for object detection and classification",
-      "citations": 2,
+      "title": "TREA: Low-precision Time-Multiplexed, Resource-Efficient Edge Accelerator for Object Detection and Classification",
+      "citations": 1,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15349601218810495778"
     },
     {
@@ -170,7 +170,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1836583490008800653"
     }
   ],
-  "updated_at": "2026-12-07T13:44:56Z",
-  "synced_at": "2026-12-09T16:57:16Z",
+  "updated_at": "2026-12-10T18:30:32Z",
+  "synced_at": "2026-12-10T18:30:32Z",
   "source_url": "https://scholar.google.com/citations?user=qqAsAJ4AAAAJ&hl=en&oi=ao"
 }
