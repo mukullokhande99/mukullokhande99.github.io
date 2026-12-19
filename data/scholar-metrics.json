@@ -1,6 +1,6 @@
 {
   "profile_id": "qqAsAJ4AAAAJ",
-  "citations": 220,
+  "citations": 224,
   "h_index": 7,
   "i10_index": 5,
   "articles": [
@@ -41,7 +41,7 @@
     },
     {
       "title": "Corvet: A cordic-powered, resource-frugal mixed-precision vector processing engine for high-throughput aiot applications",
-      "citations": 1,
+      "citations": 2,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15147592067877135743"
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "title": "Flex-PE: Flexible and SIMD multiprecision processing element for AI workloads",
-      "citations": 59,
+      "citations": 60,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12966948204058567294"
     },
     {
@@ -136,7 +136,7 @@
     },
     {
       "title": "Retrospective: A cordic based configurable activation function for nn applications",
-      "citations": 23,
+      "citations": 25,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5665477958927018951"
     },
     {
@@ -170,7 +170,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1836583490008800653"
     }
   ],
-  "updated_at": "2026-12-12T18:29:32Z",
-  "synced_at": "2026-12-18T09:48:40Z",
+  "updated_at": "2026-12-19T09:23:08Z",
+  "synced_at": "2026-12-19T09:23:08Z",
   "source_url": "https://scholar.google.com/citations?user=qqAsAJ4AAAAJ&hl=en&oi=ao"
 }
