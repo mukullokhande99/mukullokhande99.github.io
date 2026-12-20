@@ -302,17 +302,6 @@
 
   // Publication author lists are comma-separated strings, in credited order.
   const firstAuthorOf = publication => String(publication.authors || "").split(",")[0].trim();
-  const firstAuthorCounts = new Map();
-  publications.forEach(publication => {
-    const author = firstAuthorOf(publication);
-    if (author) firstAuthorCounts.set(author, (firstAuthorCounts.get(author) || 0) + 1);
-  });
-  [...firstAuthorCounts.keys()].sort((a, b) => a.localeCompare(b)).forEach(author => {
-    const option = document.createElement("option");
-    option.value = author;
-    option.textContent = `${author} (${firstAuthorCounts.get(author)})`;
-    firstAuthorFilter.appendChild(option);
-  });
 
   // Group papers by publication venue instead of their individual titles.
   // Conference locations/dates and journal issue metadata are not part of a venue.
@@ -342,21 +331,37 @@
     return venue.split(",")[0].trim();
   };
 
-  const updateTitleOptions = () => {
-    const eligible = publications.filter(publication =>
+  // Both dropdowns are facets of the selected publication type and year.
+  // Reset selections that are no longer available when the scope changes.
+  const updateDropdownOptions = () => {
+    const scope = publications.filter(publication =>
       (activeFilter === "all" || publication.type === activeFilter) &&
-      (activeYear === "all" || publication.year === Number(activeYear)) &&
-      (activeAuthor === "all" || firstAuthorOf(publication) === activeAuthor)
+      (activeYear === "all" || publication.year === Number(activeYear))
     );
+    if (activeAuthor !== "all" && !scope.some(publication => firstAuthorOf(publication) === activeAuthor)) activeAuthor = "all";
+    const authorScope = scope.filter(publication => activeAuthor === "all" || firstAuthorOf(publication) === activeAuthor);
+    if (activeTitle !== "all" && !authorScope.some(publication => venueOf(publication) === activeTitle)) activeTitle = "all";
+
+    const authorCounts = new Map();
+    scope.filter(publication => activeTitle === "all" || venueOf(publication) === activeTitle).forEach(publication => {
+      const author = firstAuthorOf(publication);
+      if (author) authorCounts.set(author, (authorCounts.get(author) || 0) + 1);
+    });
+    firstAuthorFilter.replaceChildren(new Option("All", "all"));
+    [...authorCounts.keys()].sort((a, b) => a.localeCompare(b)).forEach(author => {
+      firstAuthorFilter.add(new Option(`${author} (${authorCounts.get(author)})`, author));
+    });
+    firstAuthorFilter.value = activeAuthor;
+
     const venueCounts = new Map();
-    eligible.forEach(publication => {
+    authorScope.forEach(publication => {
       const venue = venueOf(publication);
       venueCounts.set(venue, (venueCounts.get(venue) || 0) + 1);
     });
-    const venues = [...venueCounts.keys()].sort((a, b) => a.localeCompare(b));
-    if (activeTitle !== "all" && !venues.includes(activeTitle)) activeTitle = "all";
     titleFilter.replaceChildren(new Option("All", "all"));
-    venues.forEach(venue => titleFilter.add(new Option(`${venue} (${venueCounts.get(venue)})`, venue)));
+    [...venueCounts.keys()].sort((a, b) => a.localeCompare(b)).forEach(venue => {
+      titleFilter.add(new Option(`${venue} (${venueCounts.get(venue)})`, venue));
+    });
     titleFilter.value = activeTitle;
   };
 
@@ -591,7 +596,7 @@
       candidate.classList.toggle("active", selected);
       candidate.setAttribute("aria-pressed", String(selected));
     });
-    updateTitleOptions();
+    updateDropdownOptions();
     updateFilterCounts();
     render();
   }));
@@ -603,13 +608,14 @@
       candidate.classList.toggle("active", selected);
       candidate.setAttribute("aria-pressed", String(selected));
     });
-    updateTitleOptions();
+    updateDropdownOptions();
     updateFilterCounts();
     render();
   }));
 
   titleFilter.addEventListener("change", () => {
     activeTitle = titleFilter.value;
+    updateDropdownOptions();
     updateFilterCounts();
     render();
   });
@@ -617,7 +623,7 @@
   search.addEventListener("input", render);
   firstAuthorFilter.addEventListener("change", () => {
     activeAuthor = firstAuthorFilter.value;
-    updateTitleOptions();
+    updateDropdownOptions();
     updateFilterCounts();
     render();
   });
@@ -733,7 +739,7 @@
     if (!document.hidden) updateScholarMetrics();
   });
   updateVisitorCount();
-  updateTitleOptions();
+  updateDropdownOptions();
   updateFilterCounts();
   render();
 })();
