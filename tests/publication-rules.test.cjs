@@ -11,6 +11,7 @@ const fixture = extra => ({ type: "conference", year: 2027, title: "Example pape
 
 test("verified name aliases use canonical abbreviations without changing unrelated people", () => {
   assert.equal(rules.canonicalizeAuthors(" Mohd. F. Khan, VIJAY  P SHARMA, Santosh Vishvakarma, Adam Teman, Ratko Pilipović "), "Mohd F. Khan, Vijay P. Sharma, Santosh K. Vishvakarma, Adam Teman, Ratko Pilipović");
+  assert.equal(rules.canonicalizeAuthors("Ratko Pilipovic"), "Ratko Pilipović");
   assert.equal(rules.canonicalizeAuthors("Vijay P. Sharma Jr., Other Khan"), "Vijay P. Sharma Jr., Other Khan");
   for (const type of ["conference", "journal", "advanced", "patent"]) {
     assert.equal(rules.normalizePublication(fixture({type})).authors, "Mohd F. Khan, Vijay P. Sharma, Santosh K. Vishvakarma");
