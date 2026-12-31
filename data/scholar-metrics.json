@@ -1,6 +1,6 @@
 {
   "profile_id": "qqAsAJ4AAAAJ",
-  "citations": 225,
+  "citations": 220,
   "h_index": 7,
   "i10_index": 5,
   "articles": [
@@ -76,7 +76,7 @@
     },
     {
       "title": "HOAA: Hybrid Overestimating Approximate Adder for Enhanced Performance Processing Engine",
-      "citations": 20,
+      "citations": 18,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16414332940573121101"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "title": "LPRE: Logarithmic Posit-enabled Reconfigurable edge-AI Engine",
-      "citations": 30,
+      "citations": 29,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8466834694576328665"
     },
     {
@@ -100,7 +100,7 @@
       "cited_by_url": ""
     },
     {
-      "title": "POLARON: Precision-aware on-device learning and adaptive runtime-configurable AI acceleration",
+      "title": "POLARON: Precision-aware On-device Learning and Adaptive Runtime-cONfigurable AI acceleration",
       "citations": 5,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10779982914657884622"
     },
@@ -110,7 +110,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18431234439202964597"
     },
     {
-      "title": "QForce-RL: Quantized FPGA-optimized Reinforcement Learning Compute Engine",
+      "title": "QForce-RL: Quantized FPGA-Optimized Reinforcement Learning Compute Engine",
       "citations": 5,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6013191298976039837"
     },
@@ -136,7 +136,7 @@
     },
     {
       "title": "Retrospective: A cordic based configurable activation function for nn applications",
-      "citations": 25,
+      "citations": 23,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5665477958927018951"
     },
     {
@@ -170,7 +170,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1836583490008800653"
     }
   ],
-  "updated_at": "2026-12-25T10:45:13Z",
-  "synced_at": "2026-12-30T10:54:54Z",
+  "updated_at": "2026-12-31T11:13:19Z",
+  "synced_at": "2026-12-31T11:13:19Z",
   "source_url": "https://scholar.google.com/citations?user=qqAsAJ4AAAAJ&hl=en&oi=ao"
 }
