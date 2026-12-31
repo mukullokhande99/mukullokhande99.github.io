@@ -10,7 +10,8 @@
     ["Mohd F. Khan", "Mohd Faisal Khan", "Mohd. F. Khan", "Mohd. Faisal Khan"],
     ["Vijay P. Sharma", "Vijay Pratap Sharma"],
     ["Santosh K. Vishvakarma", "Santosh Kumar Vishvakarma", "Santosh Vishvakarma"],
-    ["Mohd S. Mansoori", "Mohd. S. Mansoori"]
+    ["Mohd S. Mansoori", "Mohd. S. Mansoori"],
+    ["Ratko Pilipović", "Ratko Pilipovic"]
   ];
   const authorKey = name => name.normalize("NFKC").replace(/\./g, "").replace(/\s+/g, " ").trim().toLowerCase();
   const authorAliases = new Map(authorGroups.flatMap(group => group.map(name => [authorKey(name), group[0]])));
