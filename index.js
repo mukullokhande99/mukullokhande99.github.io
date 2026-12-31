@@ -439,7 +439,7 @@
     {
       name: "Dr. Narendra S. Dhakad",
       aliases: ["Narendra S. Dhakad", "Narendra Singh Dhakad", "Narendra Dhakad"],
-      rankPriority: 7,
+      rankPriority: 8,
       affiliation: "Intel, Bengaluru",
       affiliationUrl: "https://www.intel.com/",
       logoDomain: "intel.com",
@@ -448,7 +448,7 @@
     {
       name: "Dr. Isuru S. Dasanayake",
       aliases: ["Isuru S. Dasanayake", "Isuru Dasanayake"],
-      rankPriority: 8,
+      rankPriority: 9,
       affiliation: "University of Peradeniya, Sri Lanka",
       affiliationUrl: "https://web2.ee.pdn.ac.lk/people/IsuruD",
       logoDomain: "pdn.ac.lk",
@@ -466,7 +466,7 @@
     {
       name: "Dr. Saptarshi Ghosh",
       aliases: ["Saptarshi Ghosh"],
-      rankPriority: 6,
+      rankPriority: 7,
       affiliation: "Indian Institute of Technology Indore",
       affiliationUrl: "https://people.iiti.ac.in/~sghosh/",
       logoDomain: "iiti.ac.in",
@@ -475,7 +475,7 @@
     {
       name: "Prof. Alberto Bosio",
       aliases: ["Alberto Bosio"],
-      rankPriority: 9,
+      rankPriority: 6,
       affiliation: "École Centrale de Lyon, France",
       affiliationUrl: "https://edeea.universite-lyon.fr/m-alberto-bosio--21773.kjsp",
       logoDomain: "ec-lyon.fr",
