@@ -471,6 +471,15 @@
       affiliationUrl: "https://people.iiti.ac.in/~sghosh/",
       logoDomain: "iiti.ac.in",
       logoCode: "IITI"
+    },
+    {
+      name: "Prof. Alberto Bosio",
+      aliases: ["Alberto Bosio"],
+      rankPriority: 9,
+      affiliation: "École Centrale de Lyon, France",
+      affiliationUrl: "https://edeea.universite-lyon.fr/m-alberto-bosio--21773.kjsp",
+      logoDomain: "ec-lyon.fr",
+      logoCode: "ECL"
     }
   ];
 
