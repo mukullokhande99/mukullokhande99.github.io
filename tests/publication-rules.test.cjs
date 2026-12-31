@@ -118,8 +118,8 @@ test("browser rendering uses the same correction rules and emits acceptance badg
   const js=fs.readFileSync(path.join(root,"index.js"),"utf8");
   // Exercise the site's actual data initialization and card renderer.
   const initialization=js.slice(js.indexOf('  const publications ='),js.indexOf('  const list ='));
-  Object.assign(c,{activeFilter:"conference",activeYear:"all",search:{value:"PRIME:"},count:{},empty:{},list:{innerHTML:""},typeLabels:{conference:"Conference"},findScholarArticle:()=>null,enableDepthCards:()=>{}});
-  const rendering=js.slice(js.indexOf('  const escapeHTML ='),js.indexOf('  const collaboratorProfiles ='))+js.slice(js.indexOf('  const render ='),js.indexOf('  typeFilters.forEach(button => button.addEventListener'));
+  Object.assign(c,{activeFilter:"conference",activeYear:"all",activeAuthor:"all",activeTitle:"all",search:{value:"PRIME:"},count:{},empty:{},list:{innerHTML:""},typeLabels:{conference:"Conference",journal:"Journal",advanced:"Advanced stage"},findScholarArticle:()=>null,enableDepthCards:()=>{}});
+  const rendering=js.slice(js.indexOf('  const firstAuthorOf ='),js.indexOf('  // Both dropdowns'))+js.slice(js.indexOf('  const escapeHTML ='),js.indexOf('  const collaboratorProfiles ='))+js.slice(js.indexOf('  const render ='),js.indexOf('  typeFilters.forEach(button => button.addEventListener'));
   vm.runInContext(initialization+rendering+'render();',c);
   assert.equal(c.count.textContent,"1 work");
   assert.match(c.list.innerHTML,/<span class="pub-status accepted">\[Accepted\]<\/span>/);
@@ -131,6 +131,20 @@ test("browser rendering uses the same correction rules and emits acceptance badg
   c.activeFilter="journal";c.activeYear="all";c.search.value="FALCON-XR";
   vm.runInContext('render();',c);
   assert.doesNotMatch(c.list.innerHTML,/pub-status/);
+  c.PUBLICATIONS.push(c.PublicationRules.normalizePublication(fixture({type:"advanced",title:"Fixture JSA revision",authors:"Test Author",venue:"Elsevier Journal of Systems Architecture",status:"Advanced revision",indexing:"SCIE · Scopus",quartile:"Q1",impactFactor:"5.3"})));
+  c.PUBLICATIONS.push(c.PublicationRules.normalizePublication(fixture({type:"advanced",title:"Fixture Integration revision",authors:"Test Author",venue:"Integration, the VLSI Journal, Elsevier",status:"Advanced revision",indexing:"SCIE · Scopus",quartile:"Q3",impactFactor:"2.6"})));
+  c.activeFilter="advanced";c.activeYear="2027";c.search.value="";
+  c.activeAuthor="Test Author";c.activeTitle="Journal of Systems Architecture";
+  vm.runInContext('render();',c);
+  assert.equal(c.count.textContent,"1 work");
+  assert.match(c.list.innerHTML,/Fixture JSA revision/);
+  assert.match(c.list.innerHTML,/Advanced revision/);
+  assert.doesNotMatch(c.list.innerHTML,/pub-status accepted/);
+  c.activeAuthor="Test Author";c.activeTitle="Integration, the VLSI Journal";
+  vm.runInContext('render();',c);
+  assert.equal(c.count.textContent,"1 work");
+  assert.match(c.list.innerHTML,/Fixture Integration revision/);
+  assert.match(c.list.innerHTML,/Advanced revision/);
   c.PUBLICATIONS.push(c.PublicationRules.normalizePublication(fixture({title:"Long-form collaborator alias",authors:"Omkar Rajesh Kokane"})));
   c.collaborationList={innerHTML:"",querySelectorAll:()=>[]};
   c.window.requestAnimationFrame=()=>{};
