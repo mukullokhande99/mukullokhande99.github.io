@@ -1,7 +1,7 @@
 {
   "profile_id": "qqAsAJ4AAAAJ",
-  "citations": 220,
-  "h_index": 7,
+  "citations": 221,
+  "h_index": 8,
   "i10_index": 5,
   "articles": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "title": "Bio-rv: Low-power resource-efficient risc-v processor for biomedical applications",
-      "citations": 7,
+      "citations": 8,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2000027724541432098"
     },
     {
@@ -170,7 +170,7 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1836583490008800653"
     }
   ],
-  "updated_at": "2026-12-31T11:13:19Z",
-  "synced_at": "2026-12-31T11:13:19Z",
+  "updated_at": "2027-01-01T11:21:17Z",
+  "synced_at": "2027-01-01T11:21:17Z",
   "source_url": "https://scholar.google.com/citations?user=qqAsAJ4AAAAJ&hl=en&oi=ao"
 }
